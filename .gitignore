@@ -1,0 +1,5 @@
+.env
+pages.env
+.staticrypt.json
+plain/
+node_modules/
